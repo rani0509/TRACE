@@ -29,7 +29,6 @@ s(x) = α(x) · z_can(x) + β(x) · z_eth(x) + b(x),     α, β ≥ 0
 | `run_ablation.py` | Structural ablation (Table 5) |
 | `run_compare.py` | Comparison with the baselines (Tables 7–10) |
 | `run_cost.py` | Inference cost (Table 11) |
-| `make_tables.py` | Prints the result tables from the raw result files |
 | `check_split.py` | Verifies that no frame is shared between train, validation and test |
 | `paper_results/` | Raw result files behind the tables in the paper |
 
